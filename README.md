@@ -1,11 +1,15 @@
-# SQL Server – Snapshot Isolation
+# SQL Server Snapshot Isolation
 
-Practical SQL scripts demonstrating SQL Server
-Snapshot Isolation and Read Committed Snapshot Isolation.
+Practical SQL Server examples demonstrating:
 
-## Full Technical Explanation
+- Snapshot Isolation
+- Read Committed Snapshot Isolation (RCSI)
+- ALLOW_SNAPSHOT_ISOLATION (ASI)
+- Row Versioning
+- Transaction-Level Read Consistency
+- Statement-Level Read Consistency
 
-For detailed explanations, architecture, configuration,
-and practical examples, visit:
+## Full Technical Article
 
-[SQL Versus – Database Knowledge Platform](https://sql-versus.com)
+Read the complete technical explanation on
+[SQL Versus](https://sql-versus.com).
